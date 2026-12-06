@@ -1,180 +1,113 @@
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:06B6D4&height=190&section=header&text=BIKESH%20YADAV&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=DEVELOPER%20%7C%20CYBERSECURITY%20ENTHUSIAST&descAlignY=60&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,50:075985,100:06B6D4\&height=190\&section=header\&text=BIKESH%20YADAV\&fontSize=50\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=DEVELOPER%20%7C%20CYBERSECURITY%20ENTHUSIAST\&descAlignY=60\&descSize=15)" width="100%"/>
+# Hi, I'm Bikesh Yadav 👋
 
-\<br/>
+### Developer | Cybersecurity Enthusiast | Technology Explorer
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2500&pause=800&color=00F5FF&center=true&vCenter=true&width=600&lines=Web+Developer;Cybersecurity+Enthusiast;AI+%26+Technology+Explorer;Building+Digital+Solutions;Learn+%7C+Build+%7C+Secure](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=20\&duration=2500\&pause=800\&color=00F5FF\&center=true\&vCenter=true\&width=600\&lines=Web+Developer;Cybersecurity+Enthusiast;AI+%26+Technology+Explorer;Building+Digital+Solutions;Learn+%7C+Build+%7C+Secure)" />
+Building digital solutions through code, creativity, and innovation.
 
-\<br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Web+Developer;Cybersecurity+Enthusiast;AI+%26+Technology+Explorer;Building+Digital+Solutions" />
 
-\<a href="[https://github.com/designerbikesh](https://github.com/designerbikesh)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge&logo=github&logoColor=00F5FF](https://img.shields.io/badge/GitHub-Follow-111827?style=for-the-badge\&logo=github\&logoColor=00F5FF)"/>
-\</a>
-\<a href="[https://www.bikeshkumaryadav.com.np](https://www.bikeshkumaryadav.com.np)">
-\<img src="[https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=00F5FF](https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge\&logo=googlechrome\&logoColor=00F5FF)"/>
-\</a>
+<br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=designerbikesh&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=designerbikesh\&style=for-the-badge\&color=0891B2\&label=PROFILE+VIEWS)"/>
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/designerbikesh)
+[![Portfolio](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://www.bikeshkumaryadav.com.np)
 
-\</div>
+</div>
 
 ---
 
-## `01. WHOAMI` 👨‍💻
+## 👨‍💻 About Me
 
-```bash
-┌──(bikesh㉿github)-[~]
-└─$ whoami
+I'm Bikesh Yadav, a student and technology enthusiast from Nepal passionate about building useful digital solutions.
 
-Name       : Bikesh Yadav
-Location   : Nepal 🇳🇵
-Role       : Student & Developer
-Interests  : Cybersecurity, Web Development, AI
-Mindset    : Learn. Build. Secure. Innovate.
-```
-
-I'm a student and technology enthusiast passionate about creating digital solutions and exploring emerging technologies.
-
-- 🌐 Developing modern and responsive websites.
-- 🔐 Exploring cybersecurity and digital security.
-- 🤖 Interested in Artificial Intelligence.
-- 🚀 Building educational and community-focused platforms.
-- 📚 Learning new technologies and improving my skills.
-- 🎯 Creating meaningful digital experiences.
+- 🌍 Based in Nepal 🇳🇵
+- 💻 Interested in Web Development and Cybersecurity.
+- 🤖 Exploring Artificial Intelligence and emerging technologies.
+- 🚀 Building educational and community-focused digital platforms.
+- 📚 Continuously learning and improving my technical skills.
+- 🎯 Goal: Become a skilled technology professional and create meaningful impact.
 
 ---
 
-## `02. TECH STACK` ⚡
-
-\<div align="center">
+## 🛠️ Technologies & Tools
 
 ### Programming & Development
 
-\<img src="[https://skillicons.dev/icons?i=html,css,js&theme=dark](https://skillicons.dev/icons?i=html,css,js\&theme=dark)" />
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-### Database & Development Tools
 
-\<img src="[https://skillicons.dev/icons?i=firebase,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=firebase,git,github,vscode\&theme=dark)" />
+### Database & Tools
 
-\</div>
-
----
-
-## `03. CYBERSECURITY INTERESTS` 🛡️
-
-\<div align="center">
-
-\<img src="[https://img.shields.io/badge/WEB%20SECURITY-Exploring-00D9FF?style=for-the-badge&logo=owasp&logoColor=white](https://img.shields.io/badge/WEB%20SECURITY-Exploring-00D9FF?style=for-the-badge\&logo=owasp\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/NETWORK%20SECURITY-Learning-0891B2?style=for-the-badge&logo=linux&logoColor=white](https://img.shields.io/badge/NETWORK%20SECURITY-Learning-0891B2?style=for-the-badge\&logo=linux\&logoColor=white)"/>
-\<img src="[https://img.shields.io/badge/DIGITAL%20SECURITY-Interested-164E63?style=for-the-badge&logo=protonvpn&logoColor=white](https://img.shields.io/badge/DIGITAL%20SECURITY-Interested-164E63?style=for-the-badge\&logo=protonvpn\&logoColor=white)"/>
-
-\</div>
-
-```text
-> Exploring Cybersecurity
-> Understanding Web Security
-> Learning Secure Development
-> Studying Digital Technologies
-> Building Security Awareness
-```
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
-## `04. FEATURED PROJECTS` 🚀
+## 🚀 Featured Projects
 
-### 📚 Plus 2 Guru
-
+### 1. Plus 2 Guru
 Educational web platform focused on helping students access educational resources.
 
-**Website:** [https://www.bikeshyadav11.com.np](https://www.bikeshyadav11.com.np)
+🌐 Website: https://www.bikeshyadav11.com.np
 
-**Focus:** Educational Technology | Web Development
 
----
-
-### 🌐 Basbariya Yuwa Club
-
+### 2. Basbariya Yuwa Club
 Official website project for a local youth organization.
 
-**Focus:** Community | Youth Engagement | Web Development
+### 3. Personal Portfolio
+A professional portfolio showcasing my skills, education, projects, and goals.
 
 ---
 
-### 💻 Personal Portfolio
+## 📊 GitHub Statistics
 
-A personal portfolio showcasing my education, skills, projects, and development journey.
+<div align="center">
 
-**Website:** [https://www.bikeshkumaryadav.com.np](https://www.bikeshkumaryadav.com.np)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=designerbikesh&show_icons=true&theme=tokyonight&hide_border=true" />
 
----
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=designerbikesh&layout=compact&theme=tokyonight&hide_border=true" />
 
-## `05. GITHUB STATISTICS` 📊
+<br/>
 
-\<div align="center">
+<img src="https://streak-stats.demolab.com?user=designerbikesh&theme=tokyonight&hide_border=true" />
 
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=designerbikesh&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=designerbikesh\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)"/>
-
-\<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=designerbikesh&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=designerbikesh\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
-
-\<br/>\<br/>
-
-\<img width="70%" src="[https://streak-stats.demolab.com/?user=designerbikesh&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com/?user=designerbikesh\&theme=tokyonight\&hide_border=true)"/>
-
-\</div>
+</div>
 
 ---
 
-## `06. CONTRIBUTION ACTIVITY` 🐍
+## 🎯 Current Focus
 
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=designerbikesh&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=designerbikesh\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%"/>
-
-\</div>
-
----
-
-## `07. CURRENT MISSION` 🎯
-
-```yaml
-name: Bikesh Yadav
-country: Nepal
-
-currently_learning:
-  - Advanced Web Development
-  - Cybersecurity Fundamentals
-  - Artificial Intelligence
-  - Software Engineering
-
-goals:
-  - Build useful digital products
-  - Improve technical knowledge
-  - Explore cybersecurity
-  - Contribute to open source
-  - Create technology for social impact
-
-philosophy: "Think. Code. Secure. Innovate."
-```
+- Advanced Web Development
+- Cybersecurity Fundamentals
+- Artificial Intelligence
+- Software Engineering
+- Open Source Contributions
+- Building impactful digital products
 
 ---
 
-## `08. CONNECT WITH ME` 🤝
+## 🤝 Connect With Me
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/designerbikesh](https://github.com/designerbikesh)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+[![GitHub](https://img.shields.io/badge/GitHub-designerbikesh-181717?style=for-the-badge&logo=github)](https://github.com/designerbikesh)
 
-\<a href="[https://www.bikeshkumaryadav.com.np](https://www.bikeshkumaryadav.com.np)"> \<img src="[https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black](https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge\&logo=googlechrome\&logoColor=black)"/> \</a>
+[![Portfolio](https://img.shields.io/badge/Personal_Website-Visit-00D9FF?style=for-the-badge&logo=googlechrome)](https://www.bikeshkumaryadav.com.np)
 
-\<br/>\<br/>
+</div>
 
-### 💻 BUILD WITH PURPOSE. 🔐 THINK WITH SECURITY.
+---
 
-**"Dream Big. Code Smart. Create Impact."**
+<div align="center">
 
-\<br/>
+### 💡 "Dream Big. Build Smart. Create Impact."
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:075985,100:020617&height=110&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:06B6D4,50:075985,100:020617\&height=110\&section=footer)" width="100%"/>
+⭐ Thanks for visiting my GitHub profile!
 
-\</div>
+</div>
+  
